@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    
+}
+.heading{
+    height: 100px;
+    background-color: #081b31;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.score{
+    height: 100px;
+    display: flex;
+    justify-content: center;
+align-items: center;
+gap:2rem;
+background-color: yellow;
+}
+.sc{
+    font-size: 2rem;
+}
+.footer{
+    height: 100px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: yellow;
+    
+}
+h3{
+  height: 40px; 
+  width: 300px;
+  display: flex;
+  text-align: center; 
+  justify-content: center;
+  align-items: center;
+  background-color: #081b31;
+    color: white;
+border-radius: 0.5rem;
+}
+.choices{
+    
+    height: 200px;
+   background-color: yellow;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+  
+    gap: 1rem;
+
+
+
+   
+}
+
+
+.image{
+    height: 120px;
+    width: 0px;
+    /* padding-left: 1rem; */
+    padding-right: 11rem;
+    padding-left: 1rem;
+  
+    
+
+    border-radius: 50%;
+    
+    background-size: cover;
+}
+.image:hover{
+    cursor: pointer;
+    border:2px solid black
+}
+#paper{
+background-image: url(paper.png);
+background-size: cover;
+
+}
+#scissors{
+    background-image: url(scissors.png);
+    background-size: cover;
+    
+    }
+    #rock{
+        background-image: url(rock.png);
+        background-size: cover;
+     
+        
+        }
